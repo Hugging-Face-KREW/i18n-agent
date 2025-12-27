@@ -1,0 +1,9 @@
+# Core dependencies
+requests>=2.31.0
+gradio>=5.0.0
+
+# Typing helpers (optional, for static analysis)
+typing-extensions>=4.8.0
+
+# Python version note
+# Python >=3.9 recommended
